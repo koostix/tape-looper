@@ -37,7 +37,7 @@ Full project details, screenshots, and licensing are available at **[tapelooper.
 
 ## Trial & Licensing
 
-Tape Looper includes a complete **14-day free trial**. To unlock permanently, purchase a license at **[tapelooper.com](https://tapelooper.com)** (or directly via [Lemon Squeezy](https://tapelooper.lemonsqueezy.com/checkout)) and activate your key inside the app.
+Tape Looper includes a complete **14-day free trial**. To unlock permanently, purchase a license at **[tapelooper.com](https://tapelooper.com)** (or directly via [Lemon Squeezy](https://tapelooper.lemonsqueezy.com/checkout/buy/acae9723-dc34-4706-8963-ae347bb23033)) and activate your key inside the app.
 
 - One license covers up to **3 Macs**.
 - One-time online activation via Lemon Squeezy; runs fully offline afterward.
